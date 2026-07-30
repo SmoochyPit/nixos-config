@@ -69,6 +69,7 @@
 
   programs.ssh = {
     enable = true;
+    enableDefaultConfig = false;
     includes = [
       "~/.ssh/1Password/config"
     ];
