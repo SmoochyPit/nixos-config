@@ -76,8 +76,16 @@
 
   programs.firefox.enable = true;
 
+  programs.git = {
+    enable = true;
+    config = {
+      init = {
+        defaultBranch = "main";
+      };
+    };
+  };
+
   environment.systemPackages = with pkgs; [
-    git
     w3m
     wget
   ];
