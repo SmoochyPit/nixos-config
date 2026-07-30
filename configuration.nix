@@ -78,12 +78,14 @@
 
   environment.systemPackages = with pkgs; [
     git
-    vim
     w3m
     wget
   ];
 
-  environment.variables.EDITOR = "vim";
+  programs.vim = {
+    enable = true;
+    defaultEditor = true;
+  };
 
   networking.firewall.allowedTCPPorts = [ 22 ];
   networking.firewall.allowedUDPPorts = [ 22 ];
