@@ -8,13 +8,17 @@
   nix.settings.experimental-features = [ "nix-command" "flakes" ];
   nixpkgs.config.allowUnfree = true;
 
-  boot.loader.systemd-boot.enable = true;
-  boot.loader.efi.canTouchEfiVariables = true;
+  boot.loader = {
+    systemd-boot.enable = true;
+    efi.canTouchEfiVariables = true;
+  };
 
   boot.kernelPackages = pkgs.linuxPackages_latest;
 
-  networking.hostName = "refract";
-  networking.networkmanager.enable = true;
+  networking = {
+    hostName = "refract";
+    networkmanager.enable = true;
+  };
 
   time.timeZone = "America/Denver";
 
@@ -26,8 +30,10 @@
     useXkbConfig = false;
   };
 
-  services.libinput.enable = true;
-  services.libinput.touchpad.tapping = false;
+  services.libinput = {
+    enable = true;
+    touchpad.tapping = false;
+  };
 
   services.printing.enable = true;
 
@@ -102,4 +108,3 @@
 
   system.stateVersion = "26.05"; # Do not change!
 }
-
