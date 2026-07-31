@@ -18,6 +18,9 @@
     waybar
     wofi
     yazi
+
+    xz
+    p7zip
   ];
 
   home.pointerCursor = {
