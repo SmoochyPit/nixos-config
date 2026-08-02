@@ -56,6 +56,8 @@
     systemd.enable = false; # Handled by uwsm 
   };
 
+  services.hyprpolkitagent.enable = true;
+
   programs.git = {
     enable = true;
     settings = {

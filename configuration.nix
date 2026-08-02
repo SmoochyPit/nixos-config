@@ -30,6 +30,11 @@
     useXkbConfig = false;
   };
 
+  security.polkit.enable = true;
+  security.pam.services.smooch.enableGnomeKeyring = true;
+
+  services.gnome.gnome-keyring.enable = true;
+
   services.libinput = {
     enable = true;
     touchpad.tapping = false;
@@ -90,6 +95,8 @@
       };
     };
   };
+
+  programs.seahorse.enable = true;
 
   environment.systemPackages = with pkgs; [
     w3m
