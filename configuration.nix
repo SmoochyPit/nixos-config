@@ -5,6 +5,19 @@
     [ ./hardware-configuration.nix
     ];
 
+  nixpkgs.config.packageOverrides = pkgs: with pkgs; {
+    vim = vim-full.customize {
+      vimrcConfig.customRC = ''
+        set encoding=utf-8
+        set tabstop=2
+        set shiftwidth=2
+        set expandtab
+        set number
+        set relativenumber
+      '';
+    };
+  };
+
   nix.settings.experimental-features = [ "nix-command" "flakes" ];
   nixpkgs.config.allowUnfree = true;
 
