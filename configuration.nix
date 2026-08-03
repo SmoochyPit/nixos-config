@@ -46,6 +46,15 @@
   security.polkit.enable = true;
   security.pam.services.smooch.enableGnomeKeyring = true;
 
+  services.avahi = {
+    enable = true;
+    nssmdns4 = true;
+    publish = {
+      enable = true;
+      addresses = true;
+    };
+  };
+
   services.gnome.gnome-keyring.enable = true;
 
   services.libinput = {
