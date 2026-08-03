@@ -7,11 +7,13 @@
   home.packages = with pkgs; [
     bat
     bibata-cursors
+    brightnessctl
     btop
     dunst
     dotter
     fish
     kitty
+    pulsemixer
     starship
     tmux
     wallust
