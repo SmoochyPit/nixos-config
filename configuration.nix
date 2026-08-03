@@ -62,6 +62,10 @@
     touchpad.tapping = false;
   };
 
+  services.logind.settings.Login = {
+    HandleLidSwitchExternalPower = "ignore";
+  };
+
   services.printing.enable = true;
 
   services.pipewire = {
