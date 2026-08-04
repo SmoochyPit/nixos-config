@@ -14,13 +14,13 @@
       refract = nixpkgs.lib.nixosSystem {
         specialArgs = { inherit inputs; };
         modules = [
-          ./configuration.nix
+          ./hosts/refract
           home-manager.nixosModules.home-manager
           {
             home-manager.useGlobalPkgs = true;
             home-manager.useUserPackages = true;
             home-manager.extraSpecialArgs = { inherit inputs; };
-            home-manager.users.smooch = ./home.nix;
+            home-manager.users.smooch = ./users/smooch;
           }
         ];
       };
