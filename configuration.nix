@@ -91,6 +91,7 @@
     description = "SmoochyPit";
     isNormalUser = true;
     extraGroups = [ "wheel" "networkmanager" ];
+    shell = pkgs.fish;
     openssh.authorizedKeys.keys = [
       "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAICX03jJMvmjkiH+st7NCbX4H2yHsukDyrPRhtXu0JxzF"
     ];
@@ -118,6 +119,8 @@
   ];
 
   programs.firefox.enable = true;
+
+  programs.fish.enable = true;
 
   programs.git = {
     enable = true;
