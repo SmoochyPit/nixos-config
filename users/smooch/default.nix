@@ -1,6 +1,9 @@
-{config, pkgs, lib, ... }:
+{ config, pkgs, lib, ... }:
 
 {
+  imports = [ ../../programs/hyprland
+  ];
+
   home.username = "smooch";
   home.homeDirectory = "/home/smooch";
 
@@ -50,15 +53,6 @@
       size = 11;
     };
   };
-
-  wayland.windowManager.hyprland = {
-    enable = true;
-    package = null; # Install by NixOS module instead
-    portalPackage = null; # Install by NixOS module instead
-    systemd.enable = false; # Handled by uwsm 
-  };
-
-  services.hyprpolkitagent.enable = true;
 
   programs.git = {
     enable = true;
