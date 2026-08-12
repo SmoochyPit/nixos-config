@@ -3,26 +3,8 @@
 {
   imports =
     [ ./hardware-configuration.nix
+      ../../programs/vim
     ];
-
-  nixpkgs.config.packageOverrides = pkgs: with pkgs; {
-    vim = vim-full.customize {
-      vimrcConfig.customRC = ''
-        source $VIMRUNTIME/defaults.vim
-
-        set belloff=all
-        set cursorlineopt=both
-        set encoding=utf-8
-        set expandtab
-        set ignorecase
-        set number
-        set relativenumber
-        set shiftwidth=2
-        set tabstop=2
-        set termguicolors
-      '';
-    };
-  };
 
   nix.settings.experimental-features = [ "nix-command" "flakes" ];
   nixpkgs.config.allowUnfree = true;
@@ -137,11 +119,6 @@
     w3m
     wget
   ];
-
-  programs.vim = {
-    enable = true;
-    defaultEditor = true;
-  };
 
   networking.firewall = {
     allowedTCPPorts = [ 22 ];
