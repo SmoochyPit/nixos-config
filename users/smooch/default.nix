@@ -3,7 +3,6 @@
 {
   imports = [ ../../programs/hyprland
     ../../programs/neovim
-
   ];
 
   home.username = "smooch";
