@@ -17,6 +17,8 @@
     dunst
     dotter
     fish
+    grimblast
+    killall
     kitty
     pulsemixer
     starship
@@ -84,6 +86,7 @@
   };
 
   programs.vesktop.enable = true;
+  programs.chromium.enable = true;
 
   xdg.configFile."uwsm/env".source = "${config.home.sessionVariablesPackage}/etc/profile.d/hm-session-vars.sh";
 
