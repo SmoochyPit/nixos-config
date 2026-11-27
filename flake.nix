@@ -1,5 +1,5 @@
 {
-  description = "A simple NixOS flake";
+  description = "Smooch's NixOS Flake";
 
   inputs = {
     nixpkgs.url = "github:NixOS/nixpkgs/nixos-26.05";
